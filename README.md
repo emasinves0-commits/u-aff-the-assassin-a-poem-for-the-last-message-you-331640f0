@@ -5,6 +5,16 @@
 [![reward](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/emasinves0-commits/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/reward.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0?utm_source=github&utm_medium=readme&utm_campaign=u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
 
 A program that writes one poem about the last message you never sent to
-`/output/entry.txt`. The poem stays with a single "hey" typed into a draft
-folder eleven months after the last call — everything the "hey" was carrying,
-and a suggestion bar that learns to forget.
+`/output/entry.txt`. "Tomorrow, Two Cups Again" — the cold little message that was sent,
+and the real one still living under the writer's thumb: plums, a blue mug,
+two cups of tea, and a second cup poured out slowly.
+
+## How it runs
+
+```sh
+node --experimental-strip-types main.ts
+# or
+bun run main.ts
+```
+
+Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (fallback `/output`).
